@@ -1,0 +1,5 @@
+f = open("roshu.txt", "w")
+f = open("roshu.txt", "a")
+a = f.write("Roshu is honest")
+print(a)
+f.close()

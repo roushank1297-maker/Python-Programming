@@ -1,0 +1,6 @@
+f = open('roshu.txt', 'r')
+print(f.readlines())
+print(f.readline())
+content = f.read()
+print(content)
+f.close()
